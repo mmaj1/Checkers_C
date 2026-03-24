@@ -13,32 +13,32 @@ void init_ui() {
 
     // Definicja kolorów (Foreground, Background)
 
-    // 1. Jasne pole (tło białe/szare)
+    //Jasne pole (tło białe/szare)
     init_pair(CP_LIGHT_TILE, COLOR_BLACK, COLOR_WHITE);
 
-    // 2. Ciemne pole (tło czarne)
+    //Ciemne pole (tło czarne)
     init_pair(CP_DARK_TILE, COLOR_WHITE, COLOR_BLACK);
 
-    // 3. Pionki na ciemnym polu (standard)
+    //Pionki na ciemnym polu (standard)
     init_pair(CP_P1, COLOR_RED, COLOR_BLACK);
     init_pair(CP_P2, COLOR_CYAN, COLOR_BLACK);
 
-    // 4. Kursor i Zaznaczenie (tła)
+    //Kursor i Zaznaczenie (tła)
     init_pair(CP_CURSOR, COLOR_BLACK, COLOR_GREEN);
     init_pair(CP_SELECTED, COLOR_BLACK, COLOR_YELLOW);
 
-    // 5. Tekst menu
+    //Tekst menu
     init_pair(CP_TEXT, COLOR_WHITE, COLOR_BLACK);
 
-    // 6. Pionki na tle kursora (zielonym)
+    //Pionki na tle kursora (zielonym)
     init_pair(CP_P1_CURSOR, COLOR_RED, COLOR_GREEN);
     init_pair(CP_P2_CURSOR, COLOR_CYAN, COLOR_GREEN);
 
-    // 7. Pionki na tle zaznaczenia (żółtym)
+    //Pionki na tle zaznaczenia (żółtym)
     init_pair(CP_P1_SELECTED, COLOR_RED, COLOR_YELLOW);
     init_pair(CP_P2_SELECTED, COLOR_CYAN, COLOR_YELLOW);
 
-    // 8. Ramka
+    //Ramka
     init_pair(CP_FRAME, COLOR_BLUE, COLOR_BLACK);
 }
 

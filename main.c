@@ -10,12 +10,10 @@
 #include "bot.h"
 #include "stats.h"
 
-// Deklaracja zmiennej globalnej ncurses
 extern int ESCDELAY;
 
 volatile sig_atomic_t stop_flag = 0;
 
-// obsluga sygnalow
 void handle_signal(int sig) {
     stop_flag = 1;
 }
@@ -39,12 +37,11 @@ int main(int argc, char *argv[]) {
     init_ui();
     ESCDELAY = 25;
 
-    // main loop
     while (!stop_flag) {
         int menu_choice = show_start_menu();
         if (menu_choice == -1) {
             stop_flag = 1;
-            break; //wyjscie
+            break; 
         }
 
         if (menu_choice == 2) {
